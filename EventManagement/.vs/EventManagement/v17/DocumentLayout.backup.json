@@ -1,0 +1,467 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.integrationtests\\controllers\\eventcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|solutionrelative:eventmanagement.integrationtests\\controllers\\eventcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.integrationtests\\fixtures\\customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|solutionrelative:eventmanagement.integrationtests\\fixtures\\customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDFAAE8-34EB-45F5-9A22-0158E29820B8}|EventManagement.Service\\EventManagement.Services.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.service\\dtos\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDFAAE8-34EB-45F5-9A22-0158E29820B8}|EventManagement.Service\\EventManagement.Services.csproj|solutionrelative:eventmanagement.service\\dtos\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmangement.repository\\dbcontext\\eventdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|solutionrelative:eventmangement.repository\\dbcontext\\eventdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\builders\\createeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\builders\\createeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.integrationtests\\seeders\\eventseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|solutionrelative:eventmanagement.integrationtests\\seeders\\eventseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11288782-CD56-414C-9EB3-E524C8A4E412}|EventManagement.Entities\\EventManagement.Entities.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.entities\\eventmanagement.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{11288782-CD56-414C-9EB3-E524C8A4E412}|EventManagement.Entities\\EventManagement.Entities.csproj|solutionrelative:eventmanagement.entities\\eventmanagement.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmangement.repository\\concrete\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|solutionrelative:eventmangement.repository\\concrete\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDFAAE8-34EB-45F5-9A22-0158E29820B8}|EventManagement.Service\\EventManagement.Services.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.service\\concrete\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDFAAE8-34EB-45F5-9A22-0158E29820B8}|EventManagement.Service\\EventManagement.Services.csproj|solutionrelative:eventmanagement.service\\concrete\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmangement.repository\\eventmangement.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|solutionrelative:eventmangement.repository\\eventmangement.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.integrationtests\\eventmanagement.integrationtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E55B0028-1EC0-4282-A888-1EA4E9C2404E}|EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj|solutionrelative:eventmanagement.integrationtests\\eventmanagement.integrationtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\eventmanagement.unittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\eventmanagement.unittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\builders\\eventbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\builders\\eventbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F765770-463E-43B4-849D-B527395DA81F}|EventManagement.API\\EventManagement.API.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F765770-463E-43B4-849D-B527395DA81F}|EventManagement.API\\EventManagement.API.csproj|solutionrelative:eventmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F765770-463E-43B4-849D-B527395DA81F}|EventManagement.API\\EventManagement.API.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.api\\eventmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9F765770-463E-43B4-849D-B527395DA81F}|EventManagement.API\\EventManagement.API.csproj|solutionrelative:eventmanagement.api\\eventmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBDFAAE8-34EB-45F5-9A22-0158E29820B8}|EventManagement.Service\\EventManagement.Services.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.service\\contract\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBDFAAE8-34EB-45F5-9A22-0158E29820B8}|EventManagement.Service\\EventManagement.Services.csproj|solutionrelative:eventmanagement.service\\contract\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmangement.repository\\contract\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB235DA0-F66A-4D15-9C3E-9029C68835E4}|EventMangement.Repository\\EventMangement.Repository.csproj|solutionrelative:eventmangement.repository\\contract\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F765770-463E-43B4-849D-B527395DA81F}|EventManagement.API\\EventManagement.API.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F765770-463E-43B4-849D-B527395DA81F}|EventManagement.API\\EventManagement.API.csproj|solutionrelative:eventmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\fixtures\\eventservicefixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\fixtures\\eventservicefixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\testdata\\eventtestclassdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\testdata\\eventtestclassdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\testdata\\eventtestmemberdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\testdata\\eventtestmemberdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|c:\\users\\v-santhosh\\source\\repos\\angular rest api integration\\eventmanagement\\eventmanagement.unittests\\helpers\\eventservicecollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{067606C5-A971-4E9F-8F89-43F04B50734F}|EventManagement.UnitTests\\EventManagement.UnitTests.csproj|solutionrelative:eventmanagement.unittests\\helpers\\eventservicecollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\README.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:README.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\v-santhosh\\source\\Angular REST API Integration\\EventManagement\\EventManagment.IntegrationTests\\Controllers\\EventControllerTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 621,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\Fixtures\\CustomWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "EventManagement.IntegrationTests\\Fixtures\\CustomWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\Fixtures\\CustomWebApplicationFactory.cs",
+              "RelativeToolTip": "EventManagement.IntegrationTests\\Fixtures\\CustomWebApplicationFactory.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA+wCUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:41:23.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "RelativeDocumentMoniker": "EventManagement.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "RelativeToolTip": "EventManagement.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:48:35.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Service\\Dtos\\CreateEventDto.cs",
+              "RelativeDocumentMoniker": "EventManagement.Service\\Dtos\\CreateEventDto.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Service\\Dtos\\CreateEventDto.cs",
+              "RelativeToolTip": "EventManagement.Service\\Dtos\\CreateEventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T13:27:52.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\DbContext\\EventDbContext.cs",
+              "RelativeDocumentMoniker": "EventMangement.Repository\\DbContext\\EventDbContext.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\DbContext\\EventDbContext.cs",
+              "RelativeToolTip": "EventMangement.Repository\\DbContext\\EventDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T06:22:01.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateEventRequest.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Builders\\CreateEventRequest.cs",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\Builders\\CreateEventRequest.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Builders\\CreateEventRequest.cs",
+              "RelativeToolTip": "EventManagement.UnitTests\\Builders\\CreateEventRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:46:26.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\Seeders\\EventSeeder.cs",
+              "RelativeDocumentMoniker": "EventManagement.IntegrationTests\\Seeders\\EventSeeder.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\Seeders\\EventSeeder.cs",
+              "RelativeToolTip": "EventManagement.IntegrationTests\\Seeders\\EventSeeder.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:45:34.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventManagement.Entities",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Entities\\EventManagement.Entities.csproj",
+              "RelativeDocumentMoniker": "EventManagement.Entities\\EventManagement.Entities.csproj",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Entities\\EventManagement.Entities.csproj",
+              "RelativeToolTip": "EventManagement.Entities\\EventManagement.Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T14:02:38.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\Concrete\\EventRepository.cs",
+              "RelativeDocumentMoniker": "EventMangement.Repository\\Concrete\\EventRepository.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\Concrete\\EventRepository.cs",
+              "RelativeToolTip": "EventMangement.Repository\\Concrete\\EventRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:53:48.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Service\\Concrete\\EventService.cs",
+              "RelativeDocumentMoniker": "EventManagement.Service\\Concrete\\EventService.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Service\\Concrete\\EventService.cs",
+              "RelativeToolTip": "EventManagement.Service\\Concrete\\EventService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:05:11.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EventMangement.Repository",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\EventMangement.Repository.csproj",
+              "RelativeDocumentMoniker": "EventMangement.Repository\\EventMangement.Repository.csproj",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\EventMangement.Repository.csproj",
+              "RelativeToolTip": "EventMangement.Repository\\EventMangement.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T14:02:32.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EventManagement.UnitTests.csproj",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\EventManagement.UnitTests.csproj",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\EventManagement.UnitTests.csproj",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\EventManagement.UnitTests.csproj",
+              "RelativeToolTip": "EventManagement.UnitTests\\EventManagement.UnitTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T09:24:28.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventManagement.IntegrationTests",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj",
+              "RelativeDocumentMoniker": "EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj",
+              "RelativeToolTip": "EventManagement.IntegrationTests\\EventManagement.IntegrationTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T13:14:05.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EventBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Builders\\EventBuilder.cs",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\Builders\\EventBuilder.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Builders\\EventBuilder.cs",
+              "RelativeToolTip": "EventManagement.UnitTests\\Builders\\EventBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T01:58:23.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "EventManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.API\\Program.cs",
+              "RelativeToolTip": "EventManagement.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:08:41.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventManagement.API.csproj",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.API\\EventManagement.API.csproj",
+              "RelativeDocumentMoniker": "EventManagement.API\\EventManagement.API.csproj",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.API\\EventManagement.API.csproj",
+              "RelativeToolTip": "EventManagement.API\\EventManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T06:01:12.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Service\\Contract\\IEventService.cs",
+              "RelativeDocumentMoniker": "EventManagement.Service\\Contract\\IEventService.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.Service\\Contract\\IEventService.cs",
+              "RelativeToolTip": "EventManagement.Service\\Contract\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T03:41:49.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\Contract\\IEventRepository.cs",
+              "RelativeDocumentMoniker": "EventMangement.Repository\\Contract\\IEventRepository.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventMangement.Repository\\Contract\\IEventRepository.cs",
+              "RelativeToolTip": "EventMangement.Repository\\Contract\\IEventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T13:21:08.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EventManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.API\\appsettings.json",
+              "RelativeToolTip": "EventManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T05:21:44.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EventControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\Angular REST API Integration\\EventManagement\\EventManagment.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Angular REST API Integration\\EventManagement\\EventManagment.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\Angular REST API Integration\\EventManagement\\EventManagment.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "RelativeToolTip": "..\\..\\..\\Angular REST API Integration\\EventManagement\\EventManagment.IntegrationTests\\Controllers\\EventControllerTests.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T15:59:51.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EventTestClassData.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\TestData\\EventTestClassData.cs",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\TestData\\EventTestClassData.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\TestData\\EventTestClassData.cs",
+              "RelativeToolTip": "EventManagement.UnitTests\\TestData\\EventTestClassData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:08:13.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EventServiceFixture.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Fixtures\\EventServiceFixture.cs",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\Fixtures\\EventServiceFixture.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Fixtures\\EventServiceFixture.cs",
+              "RelativeToolTip": "EventManagement.UnitTests\\Fixtures\\EventServiceFixture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:54:47.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EventTestMemberData.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\TestData\\EventTestMemberData.cs",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\TestData\\EventTestMemberData.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\TestData\\EventTestMemberData.cs",
+              "RelativeToolTip": "EventManagement.UnitTests\\TestData\\EventTestMemberData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:09:06.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EventServiceCollection.cs",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Helpers\\EventServiceCollection.cs",
+              "RelativeDocumentMoniker": "EventManagement.UnitTests\\Helpers\\EventServiceCollection.cs",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\EventManagement.UnitTests\\Helpers\\EventServiceCollection.cs",
+              "RelativeToolTip": "EventManagement.UnitTests\\Helpers\\EventServiceCollection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:56:03.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "README.txt",
+              "DocumentMoniker": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\README.txt",
+              "RelativeDocumentMoniker": "README.txt",
+              "ToolTip": "C:\\Users\\v-santhosh\\source\\repos\\Angular REST API Integration\\EventManagement\\README.txt",
+              "RelativeToolTip": "README.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-07T08:51:44.071Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
